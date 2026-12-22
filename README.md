@@ -1,6 +1,10 @@
 # What Does a Harness Buy? Tokens, Mostly.
 
-Code and data for the paper "What Does a Harness Buy? Tokens, Mostly." by Yangze Liu and Zhongyi Han (Shandong University). Paper: [arXiv:2610.04433](https://arxiv.org/abs/2610.04433) (v2, November 2026).
+**Accepted at ICLR 2027** · [arXiv:2610.04433](https://arxiv.org/abs/2610.04433)
+
+Yangze Liu and Zhongyi Han (Shandong University)
+
+This repository contains the code and data for the experiments reported in arXiv v2.
 
 <p align="center">
   <img src="assets/fig1_overview.png" width="92%" alt="Left: input tokens per task against pass rate on the 45 hard tasks, seven models in three harnesses. Right: difference in pass rate for each pair of harnesses, one point per model, with the mean over the seven models">
@@ -36,7 +40,7 @@ The numbers, tables and figures of the paper are computed from two tables of tri
 
 | version | paper | contents |
 |---|---|---|
-| v2 (current) | arXiv v2, November 2026 | Adds a second round of runs: DeepSeek-V4.1-Flash and Claude Opus 5.5 in all three harnesses on hard45 and pool447, a second run of GLM-5.3-Flash and HY4-Preview in every harness, and SpreadsheetBench Verified and DABstep. With seven models and a rerun of each, the conclusions on pass rate and on cost are stated per model. |
+| v2 (experiments on `main`) | arXiv v2, November 2026 | Adds a second round of runs: DeepSeek-V4.1-Flash and Claude Opus 5.5 in all three harnesses on hard45 and pool447, a second run of GLM-5.3-Flash and HY4-Preview in every harness, and SpreadsheetBench Verified and DABstep. With seven models and a rerun of each, the conclusions on pass rate and on cost are stated per model. |
 | v1 | arXiv v1, October 2026 | Five models. The repository as it was for v1 is the tag `arxiv-v1`. |
 
 ## Quickstart
