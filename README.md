@@ -1,10 +1,11 @@
 # What Does a Harness Buy? Tokens, Mostly.
 
-**Accepted at ICLR 2027** · [arXiv:2610.04433](https://arxiv.org/abs/2610.04433)
+> [!IMPORTANT]
+> **Accepted at ICLR 2027** · [arXiv:2610.04433](https://arxiv.org/abs/2610.04433)
 
-Yangze Liu and Zhongyi Han (Shandong University)
+Yangze Liu and Zhongyi Han, Shandong University
 
-This repository contains the code and data for the experiments reported in arXiv v2.
+The analysis scripts and results here correspond to the experiments in arXiv v2.
 
 <p align="center">
   <img src="assets/fig1_overview.png" width="92%" alt="Left: input tokens per task against pass rate on the 45 hard tasks, seven models in three harnesses. Right: difference in pass rate for each pair of harnesses, one point per model, with the mean over the seven models">
