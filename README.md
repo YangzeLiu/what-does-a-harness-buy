@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Accepted at ICLR 2027** · [arXiv:2610.04433](https://arxiv.org/abs/2610.04433)
 
-Yangze Liu and Zhongyi Han, Shandong University
+[Yangze Liu](https://yangzeliu.github.io/) and Zhongyi Han, Shandong University
 
 The analysis scripts and results here correspond to the experiments in arXiv v2.
 
